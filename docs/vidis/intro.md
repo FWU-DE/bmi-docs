@@ -1,10 +1,18 @@
 ---
 sidebar_position: 1
-title: "Was ist VIDIS"
+title: "Was ist VIDIS?"
 ---
 
-# VIDIS: Der Vermittlungsdienst für digitale Identitäten
+VIDIS steht für **„Vermittlungsdienst für das digitale Identitätsmanagement in Schulen“** und wurde im Rahmen des DigitalPakt Schule entwickelt. Der Dienst verbindet die Identitätsmanagementsysteme der Länder mit digitalen Bildungsangeboten und ermöglicht so einen einfacheren Zugang zu digitalen Bildungsangeboten.
 
-„VIDIS“ steht für „Vermittlungsdienst für das digitale Identitätsmanagement in Schulen“. Damit ist der Vermittlungsdienst die operative Schaltstelle zwischen den Identitätsanbietern (Identity Provider, IdP) und den Diensteanbietern (Service Provider, SP). Er regelt die Zusammenarbeit zwischen den Identitätsanbietern und den Diensteanbietern, schafft damit den Zugang zu den Dienstleistungen, setzt Standards, stellt Regeln und Normen auf, beschreibt und steuert Prozesse, sorgt für eine reibungslose Ab- und Anmeldung bzw. Akkreditierung, damit beide Seiten die Dienste nutzen können. Des Weiteren stellt der Vermittlungsdienst die laufende technische Weiterentwicklung sicher und stellt eine Kommunikationsplattform für die Beteiligten bereit.
+Lehrkräfte, Lernende und Schulleitungen können sich mit ihren bereits bestehenden Zugangsdaten eines Landes- oder Schulportals bei angebundenen Bildungsangeboten anmelden. Separate Zugangsdaten für jedes einzelne Angebot sind dadurch nicht erforderlich.
 
+#### VIDIS übernimmt dabei die Rolle eines zentralen Identitätsvermittlers zwischen zwei Systemen:
 
+- **Identity Provider (IdP)**: Das Identitätsmanagementsystem eines Landes, das für die Authentifizierung der Nutzerinnen und Nutzer zuständig ist und die entsprechenden Identitätsinformationen bereitstellt.
+
+- **Service Provider (SP)**: Das digitale Bildungsangebot, das die Anmeldung über VIDIS ermöglicht und die übermittelten Identitätsinformationen zur Bereitstellung seiner Funktionen verarbeitet.
+
+**VIDIS vermittelt die Authentifizierung zwischen diesen Systemen.** Die eigentliche Anmeldung erfolgt beim zuständigen Identity Provider. Nach erfolgreicher Authentifizierung stellt VIDIS dem Bildungsangebot die für die Nutzung erforderlichen Daten zur Verfügung. Welche Identitätsinformationen an ein Bildungsangebot übermittelt werden, wird im Rahmen des Teilnahmeprozesses geprüft und abgestimmt. Die Datenschutzprüfung wird im Auftrag der Länder anhand deren Prüfkriterien durchgeführt. 
+
+![](image.png)

@@ -1,0 +1,10 @@
+{
+  "label": "Anbindung digitaler Bildungsangebote",
+  "position": 2,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Diese Dokumentation richtet sich an Entwicklerinnen und Entwickler sowie technische Verantwortliche digitaler Bildungsangebote und bietet eine Anleitung für die technische Anbindung an VIDIS auf Basis von OpenID Connect (OIDC)."
+  }
+}
